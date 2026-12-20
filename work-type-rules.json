@@ -1,0 +1,53 @@
+{
+  "issue_window_start_inclusive": "2025-01-01",
+  "issue_window_end_exclusive": "2026-12-01",
+  "permit_types": [
+    "Certificate of Appropriateness",
+    "Certificate of No Effect",
+    "Expedited Certificate of No Effect",
+    "Permit for Minor Work"
+  ],
+  "expedited_permit_type": "Expedited Certificate of No Effect",
+  "minimum_reliable_duration_count": 20,
+  "truncated_worktypes_at_characters": 999,
+  "ignored_work_types": ["Filing any work"],
+  "facade_reconstruction_work_type": "Reconstruction of Facades",
+  "main_work_types": {
+    "mortar_repointing": ["Repointing mortar joints"],
+    "stone_work": [
+      "Repair of natural and cast stone",
+      "Replacement of Deteriorated Architectural Features: Brownstone",
+      "Replacement of Deteriorated Architectural Features: Cast and natural stone"
+    ],
+    "brownstone_replacement": ["Replacement of Deteriorated Architectural Features: Brownstone"],
+    "brick_or_stucco_work": [
+      "Repair of fired clay and ceramic unit masonry",
+      "Repair of stucco",
+      "Replacement of Deteriorated Architectural Features: Brick and stucco"
+    ],
+    "terra_cotta_work": ["Replacement of Deteriorated Architectural Features: Terra cotta"],
+    "masonry_coating": ["Coating masonry facades and features"],
+    "facade_repair": ["Exterior repairs: primary facades", "Exterior repairs: secondary facades"],
+    "local_law_11_or_exterior_repair": ["Local Law 11 / exterior repairs"]
+  },
+  "compound_work_types": {
+    "Alteration, Restoration and Maintenance of existing fire escape": "LPC Rules §2-22, fire escapes",
+    "Alterations, with historic or original fabric at door surround": "LPC Rules §2-14, windows and doors, and §2-18, barrier-free access",
+    "Areaway paving, steps, or planted areas": "LPC Rules §2-17(a)(2), areaway paving, steps, or planted areas",
+    "Certificate of Occupancy, Place of Assembly, 'No Work' proposed": "LPC official Certificate of No Effect guidance, change of use with no work",
+    "Construct patio, retaining wall, berm, in-ground pool or other landscape feature": "LPC Permit Search Guide, Sitework",
+    "Dimensional, painted, and pin-mounted letters and logos at sign-bands": "LPC Rules §2-13, signage",
+    "Exterior Siamese connections/standpipes, oil fill pipes, boiler and dryer vents, and water spigots": "LPC Rules §2-20, health, safety, and utility equipment",
+    "Hookups for temporary generators and boilers, electrical boxes, and inverter boxes": "LPC Rules §2-20, health, safety, and utility equipment",
+    "Repair, alteration and replacement of existing driveway": "LPC Rules §2-17, yards and areaways",
+    "Repair, reset, replace in-kind sidewalks of other materials/design": "LPC Rules §2-19, sidewalks",
+    "Repairing, resetting, and new granite sidewalks": "LPC Rules §2-19, sidewalks",
+    "Signs, banners, artwork, kiosks, or other": "LPC Rules §2-13, signage; LPC Permit Search Guide, Signage"
+  },
+  "references": {
+    "rules": "https://www.nyc.gov/assets/lpc/downloads/pdf/Rules/Rules_of_the_NYC_Landmarks_Preservation_Commission.pdf",
+    "search_guide": "https://www.nyc.gov/assets/lpc/downloads/pdf/lpc_search_guide_keywords_for_permit_work_types.pdf",
+    "permit_guidebook": "https://www.nyc.gov/site/lpc/applications/permit-application-guide.page",
+    "certificate_of_no_effect": "https://www.nyc.gov/site/lpc/applications/certificate-of-no-effect.page"
+  }
+}

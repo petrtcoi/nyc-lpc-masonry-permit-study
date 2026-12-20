@@ -1,0 +1,829 @@
+{
+  "source_update_utc": "2026-12-07T15:06:19+00:00",
+  "source_rows": 132637,
+  "source_rows_by_borough": {
+    "Manhattan": 96099,
+    "Brooklyn": 30028,
+    "Queens": 4427,
+    "Bronx": 1599,
+    "Staten Island": 484
+  },
+  "source_rows_by_issue_year": {
+    "2000": 2,
+    "2006": 1,
+    "2015": 2,
+    "2016": 13903,
+    "2017": 13169,
+    "2018": 13419,
+    "2019": 13239,
+    "2020": 9675,
+    "2021": 11029,
+    "2022": 11667,
+    "2023": 11323,
+    "2024": 11454,
+    "2025": 12323,
+    "2026": 11431
+  },
+  "issue_window_start_inclusive": "2025-01-01",
+  "issue_window_end_exclusive": "2026-12-01",
+  "unit": "One issued permit number, counted once. One docket can contain different permits.",
+  "qualifying_permit_types": [
+    "Certificate of Appropriateness",
+    "Certificate of No Effect",
+    "Expedited Certificate of No Effect",
+    "Permit for Minor Work"
+  ],
+  "rules_file": "work-type-rules.json",
+  "official_work_tags": {
+    "mortar_repointing": [
+      "Repointing mortar joints"
+    ],
+    "stone_work": [
+      "Repair of natural and cast stone",
+      "Replacement of Deteriorated Architectural Features: Brownstone",
+      "Replacement of Deteriorated Architectural Features: Cast and natural stone"
+    ],
+    "brownstone_replacement": [
+      "Replacement of Deteriorated Architectural Features: Brownstone"
+    ],
+    "brick_or_stucco_work": [
+      "Repair of fired clay and ceramic unit masonry",
+      "Repair of stucco",
+      "Replacement of Deteriorated Architectural Features: Brick and stucco"
+    ],
+    "terra_cotta_work": [
+      "Replacement of Deteriorated Architectural Features: Terra cotta"
+    ],
+    "masonry_coating": [
+      "Coating masonry facades and features"
+    ],
+    "facade_repair": [
+      "Exterior repairs: primary facades",
+      "Exterior repairs: secondary facades"
+    ],
+    "local_law_11_or_exterior_repair": [
+      "Local Law 11 / exterior repairs"
+    ]
+  },
+  "work_group_counting": "Permits can have multiple groups. Brownstone replacement is part of stone work.",
+  "scope_definition": "Masonry-only permits have no visible work label outside the listed masonry labels after ignoring Filing any work. Mixed permits have at least one other visible label.",
+  "duration_definition": "Calendar days between the recorded receipt and issue dates for permits that were issued.",
+  "minimum_reliable_duration_count": 20,
+  "truncated_worktypes_at_characters": 999,
+  "approved_window_all_work": {
+    "permits": 15580,
+    "unique_dockets": 15580,
+    "duration_rows": 15580,
+    "median_calendar_days": 9.0,
+    "p90_calendar_days": 92,
+    "median_reliable": true,
+    "truncated": 15,
+    "permit_types": {
+      "Certificate of Appropriateness": 451,
+      "Certificate of No Effect": 7863,
+      "Expedited Certificate of No Effect": 3725,
+      "Permit for Minor Work": 3541
+    }
+  },
+  "all_work_baseline": {
+    "nyc": {
+      "all_four_types": {
+        "permits": 15580,
+        "unique_dockets": 15580,
+        "duration_rows": 15580,
+        "median_calendar_days": 9.0,
+        "p90_calendar_days": 92,
+        "median_reliable": true,
+        "truncated": 15,
+        "permit_types": {
+          "Certificate of Appropriateness": 451,
+          "Certificate of No Effect": 7863,
+          "Expedited Certificate of No Effect": 3725,
+          "Permit for Minor Work": 3541
+        }
+      },
+      "without_expedited_cne": {
+        "permits": 11855,
+        "unique_dockets": 11855,
+        "duration_rows": 11855,
+        "median_calendar_days": 18,
+        "p90_calendar_days": 112,
+        "median_reliable": true,
+        "truncated": 15,
+        "permit_types": {
+          "Certificate of Appropriateness": 451,
+          "Certificate of No Effect": 7863,
+          "Permit for Minor Work": 3541
+        }
+      }
+    },
+    "brooklyn": {
+      "all_four_types": {
+        "permits": 3353,
+        "unique_dockets": 3353,
+        "duration_rows": 3353,
+        "median_calendar_days": 15,
+        "p90_calendar_days": 113,
+        "median_reliable": true,
+        "truncated": 9,
+        "permit_types": {
+          "Certificate of Appropriateness": 143,
+          "Certificate of No Effect": 1429,
+          "Expedited Certificate of No Effect": 549,
+          "Permit for Minor Work": 1232
+        }
+      },
+      "without_expedited_cne": {
+        "permits": 2804,
+        "unique_dockets": 2804,
+        "duration_rows": 2804,
+        "median_calendar_days": 24.0,
+        "p90_calendar_days": 127,
+        "median_reliable": true,
+        "truncated": 9,
+        "permit_types": {
+          "Certificate of Appropriateness": 143,
+          "Certificate of No Effect": 1429,
+          "Permit for Minor Work": 1232
+        }
+      }
+    }
+  },
+  "facade_reconstruction": {
+    "nyc": {
+      "permits": 57,
+      "unique_dockets": 57,
+      "duration_rows": 57,
+      "median_calendar_days": 106,
+      "p90_calendar_days": 316,
+      "median_reliable": true,
+      "truncated": 2,
+      "permit_types": {
+        "Certificate of Appropriateness": 11,
+        "Certificate of No Effect": 45,
+        "Permit for Minor Work": 1
+      }
+    },
+    "brooklyn": {
+      "permits": 20,
+      "unique_dockets": 20,
+      "duration_rows": 20,
+      "median_calendar_days": 92.5,
+      "p90_calendar_days": 162,
+      "median_reliable": true,
+      "truncated": 0,
+      "permit_types": {
+        "Certificate of Appropriateness": 3,
+        "Certificate of No Effect": 16,
+        "Permit for Minor Work": 1
+      }
+    },
+    "excluded_main_tag_overlap": {
+      "nyc": 32,
+      "brooklyn": 7
+    }
+  },
+  "quality_counts": {
+    "source_rows_truncated": 33,
+    "raw_rows_in_issue_window": 23550,
+    "issue_window_rows_truncated": 16,
+    "other_regulation_types": 7969,
+    "exact_repeat_rows": 1,
+    "approved_duration_usable": 15580,
+    "approved_permits_truncated": 15,
+    "main_permits_truncated": 12,
+    "brooklyn_main_permits_truncated": 8
+  },
+  "conflicting_permit_numbers_excluded": [],
+  "nyc_facade_masonry": {
+    "total": {
+      "permits": 1770,
+      "unique_dockets": 1770,
+      "duration_rows": 1770,
+      "median_calendar_days": 48.0,
+      "p90_calendar_days": 158,
+      "median_reliable": true,
+      "truncated": 12,
+      "permit_types": {
+        "Certificate of Appropriateness": 74,
+        "Certificate of No Effect": 1231,
+        "Permit for Minor Work": 465
+      }
+    },
+    "by_scope": {
+      "masonry_only": {
+        "permits": 619,
+        "unique_dockets": 619,
+        "duration_rows": 619,
+        "median_calendar_days": 22,
+        "p90_calendar_days": 99,
+        "median_reliable": true,
+        "truncated": 0,
+        "permit_types": {
+          "Certificate of Appropriateness": 1,
+          "Certificate of No Effect": 357,
+          "Permit for Minor Work": 261
+        }
+      },
+      "mixed": {
+        "permits": 1151,
+        "unique_dockets": 1151,
+        "duration_rows": 1151,
+        "median_calendar_days": 63,
+        "p90_calendar_days": 181,
+        "median_reliable": true,
+        "truncated": 12,
+        "permit_types": {
+          "Certificate of Appropriateness": 73,
+          "Certificate of No Effect": 874,
+          "Permit for Minor Work": 204
+        }
+      }
+    },
+    "by_permit_type_and_scope": {
+      "Certificate of Appropriateness": {
+        "masonry_only": {
+          "permits": 1,
+          "unique_dockets": 1,
+          "duration_rows": 1,
+          "median_calendar_days": 160,
+          "p90_calendar_days": 160,
+          "median_reliable": false,
+          "truncated": 0,
+          "permit_types": {
+            "Certificate of Appropriateness": 1
+          }
+        },
+        "mixed": {
+          "permits": 73,
+          "unique_dockets": 73,
+          "duration_rows": 73,
+          "median_calendar_days": 102,
+          "p90_calendar_days": 222,
+          "median_reliable": true,
+          "truncated": 7,
+          "permit_types": {
+            "Certificate of Appropriateness": 73
+          }
+        }
+      },
+      "Certificate of No Effect": {
+        "masonry_only": {
+          "permits": 357,
+          "unique_dockets": 357,
+          "duration_rows": 357,
+          "median_calendar_days": 28,
+          "p90_calendar_days": 106,
+          "median_reliable": true,
+          "truncated": 0,
+          "permit_types": {
+            "Certificate of No Effect": 357
+          }
+        },
+        "mixed": {
+          "permits": 874,
+          "unique_dockets": 874,
+          "duration_rows": 874,
+          "median_calendar_days": 63.0,
+          "p90_calendar_days": 179,
+          "median_reliable": true,
+          "truncated": 5,
+          "permit_types": {
+            "Certificate of No Effect": 874
+          }
+        }
+      },
+      "Expedited Certificate of No Effect": {
+        "masonry_only": {
+          "permits": 0,
+          "unique_dockets": 0,
+          "duration_rows": 0,
+          "median_calendar_days": null,
+          "p90_calendar_days": null,
+          "median_reliable": false,
+          "truncated": 0,
+          "permit_types": {}
+        },
+        "mixed": {
+          "permits": 0,
+          "unique_dockets": 0,
+          "duration_rows": 0,
+          "median_calendar_days": null,
+          "p90_calendar_days": null,
+          "median_reliable": false,
+          "truncated": 0,
+          "permit_types": {}
+        }
+      },
+      "Permit for Minor Work": {
+        "masonry_only": {
+          "permits": 261,
+          "unique_dockets": 261,
+          "duration_rows": 261,
+          "median_calendar_days": 17,
+          "p90_calendar_days": 76,
+          "median_reliable": true,
+          "truncated": 0,
+          "permit_types": {
+            "Permit for Minor Work": 261
+          }
+        },
+        "mixed": {
+          "permits": 204,
+          "unique_dockets": 204,
+          "duration_rows": 204,
+          "median_calendar_days": 49.0,
+          "p90_calendar_days": 174,
+          "median_reliable": true,
+          "truncated": 0,
+          "permit_types": {
+            "Permit for Minor Work": 204
+          }
+        }
+      }
+    },
+    "by_issue_period": {
+      "2025": {
+        "permits": 992,
+        "unique_dockets": 992,
+        "duration_rows": 992,
+        "median_calendar_days": 43.5,
+        "p90_calendar_days": 160,
+        "median_reliable": true,
+        "truncated": 9,
+        "permit_types": {
+          "Certificate of Appropriateness": 40,
+          "Certificate of No Effect": 704,
+          "Permit for Minor Work": 248
+        }
+      },
+      "2026_Jan_Nov": {
+        "permits": 778,
+        "unique_dockets": 778,
+        "duration_rows": 778,
+        "median_calendar_days": 50.0,
+        "p90_calendar_days": 152,
+        "median_reliable": true,
+        "truncated": 3,
+        "permit_types": {
+          "Certificate of Appropriateness": 34,
+          "Certificate of No Effect": 527,
+          "Permit for Minor Work": 217
+        }
+      }
+    },
+    "by_work_group": {
+      "mortar_repointing": {
+        "permits": 829,
+        "unique_dockets": 829,
+        "duration_rows": 829,
+        "median_calendar_days": 51,
+        "p90_calendar_days": 162,
+        "median_reliable": true,
+        "truncated": 8,
+        "permit_types": {
+          "Certificate of Appropriateness": 26,
+          "Certificate of No Effect": 706,
+          "Permit for Minor Work": 97
+        }
+      },
+      "stone_work": {
+        "permits": 1118,
+        "unique_dockets": 1118,
+        "duration_rows": 1118,
+        "median_calendar_days": 49.0,
+        "p90_calendar_days": 158,
+        "median_reliable": true,
+        "truncated": 11,
+        "permit_types": {
+          "Certificate of Appropriateness": 48,
+          "Certificate of No Effect": 707,
+          "Permit for Minor Work": 363
+        }
+      },
+      "brownstone_replacement": {
+        "permits": 100,
+        "unique_dockets": 100,
+        "duration_rows": 100,
+        "median_calendar_days": 48.5,
+        "p90_calendar_days": 137,
+        "median_reliable": true,
+        "truncated": 1,
+        "permit_types": {
+          "Certificate of Appropriateness": 4,
+          "Certificate of No Effect": 43,
+          "Permit for Minor Work": 53
+        }
+      },
+      "brick_or_stucco_work": {
+        "permits": 1065,
+        "unique_dockets": 1065,
+        "duration_rows": 1065,
+        "median_calendar_days": 54,
+        "p90_calendar_days": 159,
+        "median_reliable": true,
+        "truncated": 10,
+        "permit_types": {
+          "Certificate of Appropriateness": 35,
+          "Certificate of No Effect": 945,
+          "Permit for Minor Work": 85
+        }
+      },
+      "terra_cotta_work": {
+        "permits": 175,
+        "unique_dockets": 175,
+        "duration_rows": 175,
+        "median_calendar_days": 64,
+        "p90_calendar_days": 160,
+        "median_reliable": true,
+        "truncated": 0,
+        "permit_types": {
+          "Certificate of Appropriateness": 4,
+          "Certificate of No Effect": 169,
+          "Permit for Minor Work": 2
+        }
+      },
+      "masonry_coating": {
+        "permits": 156,
+        "unique_dockets": 156,
+        "duration_rows": 156,
+        "median_calendar_days": 69.5,
+        "p90_calendar_days": 166,
+        "median_reliable": true,
+        "truncated": 0,
+        "permit_types": {
+          "Certificate of Appropriateness": 5,
+          "Certificate of No Effect": 133,
+          "Permit for Minor Work": 18
+        }
+      },
+      "facade_repair": {
+        "permits": 0,
+        "unique_dockets": 0,
+        "duration_rows": 0,
+        "median_calendar_days": null,
+        "p90_calendar_days": null,
+        "median_reliable": false,
+        "truncated": 0,
+        "permit_types": {}
+      },
+      "local_law_11_or_exterior_repair": {
+        "permits": 0,
+        "unique_dockets": 0,
+        "duration_rows": 0,
+        "median_calendar_days": null,
+        "p90_calendar_days": null,
+        "median_reliable": false,
+        "truncated": 0,
+        "permit_types": {}
+      }
+    }
+  },
+  "brooklyn_facade_masonry": {
+    "total": {
+      "permits": 577,
+      "unique_dockets": 577,
+      "duration_rows": 577,
+      "median_calendar_days": 46,
+      "p90_calendar_days": 161,
+      "median_reliable": true,
+      "truncated": 8,
+      "permit_types": {
+        "Certificate of Appropriateness": 25,
+        "Certificate of No Effect": 257,
+        "Permit for Minor Work": 295
+      }
+    },
+    "by_scope": {
+      "masonry_only": {
+        "permits": 205,
+        "unique_dockets": 205,
+        "duration_rows": 205,
+        "median_calendar_days": 17,
+        "p90_calendar_days": 73,
+        "median_reliable": true,
+        "truncated": 0,
+        "permit_types": {
+          "Certificate of No Effect": 38,
+          "Permit for Minor Work": 167
+        }
+      },
+      "mixed": {
+        "permits": 372,
+        "unique_dockets": 372,
+        "duration_rows": 372,
+        "median_calendar_days": 64.0,
+        "p90_calendar_days": 190,
+        "median_reliable": true,
+        "truncated": 8,
+        "permit_types": {
+          "Certificate of Appropriateness": 25,
+          "Certificate of No Effect": 219,
+          "Permit for Minor Work": 128
+        }
+      }
+    },
+    "by_permit_type_and_scope": {
+      "Certificate of Appropriateness": {
+        "masonry_only": {
+          "permits": 0,
+          "unique_dockets": 0,
+          "duration_rows": 0,
+          "median_calendar_days": null,
+          "p90_calendar_days": null,
+          "median_reliable": false,
+          "truncated": 0,
+          "permit_types": {}
+        },
+        "mixed": {
+          "permits": 25,
+          "unique_dockets": 25,
+          "duration_rows": 25,
+          "median_calendar_days": 86,
+          "p90_calendar_days": 138,
+          "median_reliable": true,
+          "truncated": 4,
+          "permit_types": {
+            "Certificate of Appropriateness": 25
+          }
+        }
+      },
+      "Certificate of No Effect": {
+        "masonry_only": {
+          "permits": 38,
+          "unique_dockets": 38,
+          "duration_rows": 38,
+          "median_calendar_days": 25.0,
+          "p90_calendar_days": 119,
+          "median_reliable": true,
+          "truncated": 0,
+          "permit_types": {
+            "Certificate of No Effect": 38
+          }
+        },
+        "mixed": {
+          "permits": 219,
+          "unique_dockets": 219,
+          "duration_rows": 219,
+          "median_calendar_days": 75,
+          "p90_calendar_days": 203,
+          "median_reliable": true,
+          "truncated": 4,
+          "permit_types": {
+            "Certificate of No Effect": 219
+          }
+        }
+      },
+      "Expedited Certificate of No Effect": {
+        "masonry_only": {
+          "permits": 0,
+          "unique_dockets": 0,
+          "duration_rows": 0,
+          "median_calendar_days": null,
+          "p90_calendar_days": null,
+          "median_reliable": false,
+          "truncated": 0,
+          "permit_types": {}
+        },
+        "mixed": {
+          "permits": 0,
+          "unique_dockets": 0,
+          "duration_rows": 0,
+          "median_calendar_days": null,
+          "p90_calendar_days": null,
+          "median_reliable": false,
+          "truncated": 0,
+          "permit_types": {}
+        }
+      },
+      "Permit for Minor Work": {
+        "masonry_only": {
+          "permits": 167,
+          "unique_dockets": 167,
+          "duration_rows": 167,
+          "median_calendar_days": 15,
+          "p90_calendar_days": 64,
+          "median_reliable": true,
+          "truncated": 0,
+          "permit_types": {
+            "Permit for Minor Work": 167
+          }
+        },
+        "mixed": {
+          "permits": 128,
+          "unique_dockets": 128,
+          "duration_rows": 128,
+          "median_calendar_days": 48.5,
+          "p90_calendar_days": 174,
+          "median_reliable": true,
+          "truncated": 0,
+          "permit_types": {
+            "Permit for Minor Work": 128
+          }
+        }
+      }
+    },
+    "by_issue_period": {
+      "2025": {
+        "permits": 337,
+        "unique_dockets": 337,
+        "duration_rows": 337,
+        "median_calendar_days": 41,
+        "p90_calendar_days": 159,
+        "median_reliable": true,
+        "truncated": 6,
+        "permit_types": {
+          "Certificate of Appropriateness": 15,
+          "Certificate of No Effect": 160,
+          "Permit for Minor Work": 162
+        }
+      },
+      "2026_Jan_Nov": {
+        "permits": 240,
+        "unique_dockets": 240,
+        "duration_rows": 240,
+        "median_calendar_days": 48.5,
+        "p90_calendar_days": 162,
+        "median_reliable": true,
+        "truncated": 2,
+        "permit_types": {
+          "Certificate of Appropriateness": 10,
+          "Certificate of No Effect": 97,
+          "Permit for Minor Work": 133
+        }
+      }
+    },
+    "by_work_group": {
+      "mortar_repointing": {
+        "permits": 168,
+        "unique_dockets": 168,
+        "duration_rows": 168,
+        "median_calendar_days": 56.0,
+        "p90_calendar_days": 184,
+        "median_reliable": true,
+        "truncated": 4,
+        "permit_types": {
+          "Certificate of Appropriateness": 10,
+          "Certificate of No Effect": 119,
+          "Permit for Minor Work": 39
+        }
+      },
+      "stone_work": {
+        "permits": 433,
+        "unique_dockets": 433,
+        "duration_rows": 433,
+        "median_calendar_days": 41,
+        "p90_calendar_days": 152,
+        "median_reliable": true,
+        "truncated": 7,
+        "permit_types": {
+          "Certificate of Appropriateness": 18,
+          "Certificate of No Effect": 153,
+          "Permit for Minor Work": 262
+        }
+      },
+      "brownstone_replacement": {
+        "permits": 55,
+        "unique_dockets": 55,
+        "duration_rows": 55,
+        "median_calendar_days": 38,
+        "p90_calendar_days": 120,
+        "median_reliable": true,
+        "truncated": 0,
+        "permit_types": {
+          "Certificate of No Effect": 13,
+          "Permit for Minor Work": 42
+        }
+      },
+      "brick_or_stucco_work": {
+        "permits": 206,
+        "unique_dockets": 206,
+        "duration_rows": 206,
+        "median_calendar_days": 64.0,
+        "p90_calendar_days": 183,
+        "median_reliable": true,
+        "truncated": 6,
+        "permit_types": {
+          "Certificate of Appropriateness": 9,
+          "Certificate of No Effect": 167,
+          "Permit for Minor Work": 30
+        }
+      },
+      "terra_cotta_work": {
+        "permits": 14,
+        "unique_dockets": 14,
+        "duration_rows": 14,
+        "median_calendar_days": 104.0,
+        "p90_calendar_days": 208,
+        "median_reliable": false,
+        "truncated": 0,
+        "permit_types": {
+          "Certificate of No Effect": 14
+        }
+      },
+      "masonry_coating": {
+        "permits": 37,
+        "unique_dockets": 37,
+        "duration_rows": 37,
+        "median_calendar_days": 67,
+        "p90_calendar_days": 183,
+        "median_reliable": true,
+        "truncated": 0,
+        "permit_types": {
+          "Certificate of Appropriateness": 1,
+          "Certificate of No Effect": 29,
+          "Permit for Minor Work": 7
+        }
+      },
+      "facade_repair": {
+        "permits": 0,
+        "unique_dockets": 0,
+        "duration_rows": 0,
+        "median_calendar_days": null,
+        "p90_calendar_days": null,
+        "median_reliable": false,
+        "truncated": 0,
+        "permit_types": {}
+      },
+      "local_law_11_or_exterior_repair": {
+        "permits": 0,
+        "unique_dockets": 0,
+        "duration_rows": 0,
+        "median_calendar_days": null,
+        "p90_calendar_days": null,
+        "median_reliable": false,
+        "truncated": 0,
+        "permit_types": {}
+      }
+    }
+  },
+  "facade_masonry_by_borough": {
+    "Bronx": {
+      "permits": 29,
+      "unique_dockets": 29,
+      "duration_rows": 29,
+      "median_calendar_days": 101,
+      "p90_calendar_days": 282,
+      "median_reliable": true,
+      "truncated": 0,
+      "permit_types": {
+        "Certificate of Appropriateness": 1,
+        "Certificate of No Effect": 27,
+        "Permit for Minor Work": 1
+      }
+    },
+    "Brooklyn": {
+      "permits": 577,
+      "unique_dockets": 577,
+      "duration_rows": 577,
+      "median_calendar_days": 46,
+      "p90_calendar_days": 161,
+      "median_reliable": true,
+      "truncated": 8,
+      "permit_types": {
+        "Certificate of Appropriateness": 25,
+        "Certificate of No Effect": 257,
+        "Permit for Minor Work": 295
+      }
+    },
+    "Manhattan": {
+      "permits": 1073,
+      "unique_dockets": 1073,
+      "duration_rows": 1073,
+      "median_calendar_days": 48,
+      "p90_calendar_days": 157,
+      "median_reliable": true,
+      "truncated": 4,
+      "permit_types": {
+        "Certificate of Appropriateness": 48,
+        "Certificate of No Effect": 883,
+        "Permit for Minor Work": 142
+      }
+    },
+    "Queens": {
+      "permits": 89,
+      "unique_dockets": 89,
+      "duration_rows": 89,
+      "median_calendar_days": 51,
+      "p90_calendar_days": 146,
+      "median_reliable": true,
+      "truncated": 0,
+      "permit_types": {
+        "Certificate of No Effect": 62,
+        "Permit for Minor Work": 27
+      }
+    },
+    "Staten Island": {
+      "permits": 2,
+      "unique_dockets": 2,
+      "duration_rows": 2,
+      "median_calendar_days": 53.0,
+      "p90_calendar_days": 95,
+      "median_reliable": false,
+      "truncated": 0,
+      "permit_types": {
+        "Certificate of No Effect": 2
+      }
+    }
+  }
+}

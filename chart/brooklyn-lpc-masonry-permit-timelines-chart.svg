@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">Brooklyn LPC masonry permits: median calendar days from receipt to issuance</title>
+<desc id="d">Permits listing only masonry work had a median of 17 days; permits that also listed other work had a median of 64 days. Source: brownstonecontractorcheck.com/guides/brooklyn-lpc-masonry-permit-timelines</desc>
+<rect width="1200" height="675" fill="#ffffff"/>
+<text x="64" y="84" font-size="36" font-weight="700" fill="#111111">LPC masonry permits in Brooklyn</text>
+<text x="64" y="124" font-size="21" fill="#6b6b6b">Median calendar days from recorded receipt to issuance, permits issued January 2025 through November 2026</text>
+<rect x="64" y="158" width="16" height="16" rx="3" fill="#2536d4"/>
+<text x="90" y="172" font-size="20" fill="#111111">Only masonry work listed</text>
+<rect x="394" y="158" width="16" height="16" rx="3" fill="#c9772b"/>
+<text x="420" y="172" font-size="20" fill="#111111">Other work also listed</text>
+<text x="64" y="244" font-size="22" font-weight="700" fill="#111111">All permit types</text>
+<text x="64" y="270" font-size="18" fill="#6b6b6b">205 and 372 permits</text>
+<path d="M440,224 H567.75 A4,4 0 0 1 571.75,228 V244 A4,4 0 0 1 567.75,248 H440 Z" fill="#2536d4"><title>All permit types, only masonry work listed: median 17 days, 205 permits</title></path>
+<text x="581.75" y="242" font-size="20" fill="#111111">17 days</text>
+<path d="M440,250 H932.0 A4,4 0 0 1 936.0,254 V270 A4,4 0 0 1 932.0,274 H440 Z" fill="#c9772b"><title>All permit types, other work also listed: median 64 days, 372 permits</title></path>
+<text x="946.0" y="268" font-size="20" fill="#111111">64 days</text>
+<text x="64" y="338" font-size="22" font-weight="700" fill="#111111">Permit for Minor Work</text>
+<text x="64" y="364" font-size="18" fill="#6b6b6b">167 and 128 permits</text>
+<path d="M440,318 H552.25 A4,4 0 0 1 556.25,322 V338 A4,4 0 0 1 552.25,342 H440 Z" fill="#2536d4"><title>Permit for Minor Work, only masonry work listed: median 15 days, 167 permits</title></path>
+<text x="566.25" y="336" font-size="20" fill="#111111">15 days</text>
+<path d="M440,344 H811.875 A4,4 0 0 1 815.875,348 V364 A4,4 0 0 1 811.875,368 H440 Z" fill="#c9772b"><title>Permit for Minor Work, other work also listed: median 48.5 days, 128 permits</title></path>
+<text x="825.875" y="362" font-size="20" fill="#111111">48.5 days</text>
+<text x="64" y="432" font-size="22" font-weight="700" fill="#111111">Certificate of No Effect</text>
+<text x="64" y="458" font-size="18" fill="#6b6b6b">38 and 219 permits</text>
+<path d="M440,412 H629.75 A4,4 0 0 1 633.75,416 V432 A4,4 0 0 1 629.75,436 H440 Z" fill="#2536d4"><title>Certificate of No Effect, only masonry work listed: median 25 days, 38 permits</title></path>
+<text x="643.75" y="430" font-size="20" fill="#111111">25 days</text>
+<path d="M440,438 H1017.25 A4,4 0 0 1 1021.25,442 V458 A4,4 0 0 1 1017.25,462 H440 Z" fill="#c9772b"><title>Certificate of No Effect, other work also listed: median 75 days, 219 permits</title></path>
+<text x="1031.25" y="456" font-size="20" fill="#111111">75 days</text>
+<line x1="440" y1="216" x2="440" y2="470" stroke="#111111" stroke-width="1"/>
+<line x1="64" y1="571" x2="1136" y2="571" stroke="#dddddd" stroke-width="1"/>
+<text x="64" y="605" font-size="17" fill="#6b6b6b">Source: Brownstone Contractor Check analysis of NYC Open Data LPC permit records, updated December 7, 2026. CC BY 4.0.</text>
+<text x="64" y="633" font-size="17" font-weight="700" fill="#111111">brownstonecontractorcheck.com/guides/brooklyn-lpc-masonry-permit-timelines</text>
+</svg>
